@@ -1,4 +1,4 @@
-## 📂 `winget‑helpers/` – Suggested Scripts  
+## 📂 What each script is inteded to do  
 
 | 🗂️ Script | 🎯 Goal | ✨ What It Does |
 |----------|----------|----------------|
