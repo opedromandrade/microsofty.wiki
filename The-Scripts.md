@@ -8,11 +8,5 @@
 | **cleanup‑winget.ps1** | Clear caches & temp files | Deletes `%LOCALAPPDATA%\Packages\Microsoft.DesktopAppInstaller_*\LocalCache` and runs `winget clean` to free space. |
 | **audit‑installed.ps1** | Generate an inventory report | Dumps `winget list --source winget` to `installed‑inventory.csv` with version numbers, useful for compliance or tracking. |
 
-### Quick Tips for All Scripts  
-- **Add `-ErrorAction Stop`** and wrap calls in `try / catch` blocks for clean error handling.  
-- **Log everything** to a timestamped file (`$log = "logs\$(Get-Date -Format 'yyyyMMdd_HHmmss').log"`).  
-- **Run as admin** – most winget operations need elevated privileges.  
-- **Make them modular** – export functions (`function Install‑Package { … }`) so you can dot‑source them in other scripts.  
-
 Feel free to cherry‑pick, combine, or expand these ideas to suit your workflow. Happy wing‑winging! 🚀
 
