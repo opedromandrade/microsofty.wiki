@@ -1,5 +1,3 @@
-## 📂 What each script is inteded to do  
-
 | 🗂️ Script | 🎯 Goal | ✨ What It Does |
 |----------|----------|----------------|
 | **install‑batch.ps1** | Bulk‑install a list of apps | Reads a `packages.txt` (one package ID per line) and runs `winget install –silent –accept‑source‑agreements`. |
