@@ -1,3 +1,6 @@
+# Below is a ready‑to‑drop **`privacy‑armor/`** folder layout with three PowerShell “ninja‑grade” scripts.  
+# Each file starts with a short, witty banner (emoji‑powered) and then does the hardening work.  
+
 ### 1️⃣ `01‑Telemetry‑Ninja.ps1`
 
 ```powershell
