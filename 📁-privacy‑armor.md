@@ -1,4 +1,4 @@
-## Below is a ready‑to‑drop **`privacy‑armor/`** folder layout with three PowerShell “ninja‑grade” scripts.  Each file starts with a short, witty banner (emoji‑powered) and then does the hardening work.
+Below is a ready‑to‑drop **`privacy‑armor/`** folder layout with three PowerShell “ninja‑grade” scripts.  Each file starts with a short, witty banner (emoji‑powered) and then does the hardening work.
 
 All three scripts will append their status messages to **`privacy-armor.log`**, giving you a clear record of when each step began, finished, or aborted. 
 
