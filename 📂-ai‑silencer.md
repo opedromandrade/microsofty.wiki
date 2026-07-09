@@ -6,10 +6,10 @@ The **`reduce‑telemetry.ps1`** script now disables a *bounty* of scheduled tel
 > Logs land in the sibling **`logs/`** folder.
 
 ## 📋 Table of Contents
-* [1️⃣ disable‑cortana.ps1](#1-disablecortanaps1-cortana-gonetothebackofthestage-)
-* [2️⃣ disable‑copilot.ps1](#2-disablecopilotps1-boot-the-copilot-from-the-cockpit-)
-* [3️⃣ disable‑chat‑service.ps1](#3-disablechatserviceps1-silence-the-builtin-windowschat-)
-* [4️⃣ reduce‑telemetry.ps1](#4-reducetelemetryps1-telemetry-shrinkray-now-with-a-whole-fleet-of-tasks-)
+* [1️⃣ disable‑cortana.ps1](#1-disablecortanaps1-cortana-gonetothebackofthestage)
+* [2️⃣ disable‑copilot.ps1](#2-disablecopilotps1-boot-the-copilot-from-the-cockpit)
+* [3️⃣ disable‑chat‑service.ps1](#3-disablechatserviceps1-silence-the-builtin-windows-chat)
+* [4️⃣ reduce‑telemetry.ps1](#4-reducetelemetryps1-telemetry-shrinkray-now-with-a-whole-fleet-of-tasks)
 
 ---
 
