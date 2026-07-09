@@ -9,7 +9,7 @@ The **`reduce‑telemetry.ps1`** script now disables a *bounty* of scheduled tel
 .SYNOPSIS
     Gives Cortana the silent treatment: stops its task, disables the service,
     and hides the tile so it never dares to whisper again. 🦗
-#>
+#>```
 
 ### 2️⃣ `disable‑copilot.ps1` – Boot the Copilot from the cockpit ✈️  
 
