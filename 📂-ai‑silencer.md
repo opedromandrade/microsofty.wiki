@@ -1,8 +1,17 @@
 # Windows Debloat & Privacy Scripts
+
 The **`reduce‑telemetry.ps1`** script now disables a *bounty* of scheduled telemetry tasks (the usual suspects plus a handful of hidden culprits).
 
 > **⚠️** Run every file **as Administrator** (right‑click PowerShell → *Run as administrator*).  
 > Logs land in the sibling **`logs/`** folder.
+
+## 📋 Table of Contents
+* [1️⃣ disable‑cortana.ps1](#1-disablecortanaps1-cortana-gonetothebackofthestage-)
+* [2️⃣ disable‑copilot.ps1](#2-disablecopilotps1-boot-the-copilot-from-the-cockpit-)
+* [3️⃣ disable‑chat‑service.ps1](#3-disablechatserviceps1-silence-the-builtin-windowschat-)
+* [4️⃣ reduce‑telemetry.ps1](#4-reducetelemetryps1-telemetry-shrinkray-now-with-a-whole-fleet-of-tasks-)
+
+---
 
 ## 1️⃣ `disable‑cortana.ps1` – Cortana, gone‑to‑the‑back‑of‑the‑stage 🎭  
 
@@ -15,6 +24,8 @@ The **`reduce‑telemetry.ps1`** script now disables a *bounty* of scheduled tel
 #>
 ```
 
+---
+
 ## 2️⃣ `disable‑copilot.ps1` – Boot the Copilot from the cockpit ✈️  
 
 ### Synopsis
@@ -26,6 +37,8 @@ The **`reduce‑telemetry.ps1`** script now disables a *bounty* of scheduled tel
 #>
 ```
 
+---
+
 ## 3️⃣ `disable‑chat‑service.ps1` – Silence the built‑in Windows Chat 🤐  
 
 ### Synopsis
@@ -36,6 +49,8 @@ The **`reduce‑telemetry.ps1`** script now disables a *bounty* of scheduled tel
     leaves a tidy log for future bragging rights. 📜
 #>
 ```
+
+---
 
 ## 4️⃣ `reduce‑telemetry.ps1` – Telemetry **shrink‑ray** (now with a whole fleet of tasks) 📡🛠️  
 
