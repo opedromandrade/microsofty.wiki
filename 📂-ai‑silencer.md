@@ -5,14 +5,6 @@ The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telem
 > **⚠️** Run every file **as Administrator** (right-click PowerShell → *Run as administrator*).  
 > Logs land in the sibling **`logs/`** folder.
 
-## 📋 Table of Contents
-* [1️⃣ disable-cortana.ps1](#1-disable-cortanaps1-cortana-gone-to-the-back-of-the-stage-)
-* [2️⃣ disable-copilot.ps1](#2-disable-copilotps1-boot-the-copilot-from-the-cockpit-)
-* [3️⃣ disable-chat-service.ps1](#3-disable-chat-serviceps1-silence-the-built-in-windows-chat-)
-* [4️⃣ reduce-telemetry.ps1](#4-reduce-telemetryps1-telemetry-shrink-ray-now-with-a-whole-fleet-of-tasks-)
-
----
-
 ## 1️⃣ `disable-cortana.ps1` - Cortana, gone-to-the-back-of-the-stage 🎭  
 
 ### Synopsis
