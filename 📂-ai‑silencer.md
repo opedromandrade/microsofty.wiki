@@ -1,4 +1,4 @@
-# Windows Debloat & Privacy Scripts
+Windows Debloat & Privacy Scripts
 
 The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telemetry tasks (the usual suspects plus a handful of hidden culprits).
 
