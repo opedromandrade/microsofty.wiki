@@ -5,9 +5,8 @@ The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telem
 > **⚠️** Run every file **as Administrator** (right-click PowerShell → *Run as administrator*).  
 > Logs land in the sibling **`logs/`** folder.
 
-## 1️⃣ `disable-cortana.ps1` - Cortana, gone-to-the-back-of-the-stage 🎭  
+### 1️⃣ `disable-cortana.ps1` - Cortana, gone-to-the-back-of-the-stage 🎭  
 
-### Synopsis
 ```powershell
 <#
 .SYNOPSIS
@@ -16,11 +15,7 @@ The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telem
 #>
 ```
 
----
-
-## 2️⃣ `disable-copilot.ps1` - Boot the Copilot from the cockpit ✈️  
-
-### Synopsis
+### 2️⃣ `disable-copilot.ps1` - Boot the Copilot from the cockpit ✈️  
 ```powershell
 <#
 .SYNOPSIS
@@ -29,11 +24,8 @@ The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telem
 #>
 ```
 
----
+### 3️⃣ `disable-chat-service.ps1` - Silence the built-in Windows Chat 🤐  
 
-## 3️⃣ `disable-chat-service.ps1` - Silence the built-in Windows Chat 🤐  
-
-### Synopsis
 ```powershell
 <#
 .SYNOPSIS
@@ -42,11 +34,8 @@ The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telem
 #>
 ```
 
----
+### 4️⃣ `reduce-telemetry.ps1` - Telemetry **shrink-ray** (now with a whole fleet of tasks) 📡🛠️  
 
-## 4️⃣ `reduce-telemetry.ps1` - Telemetry **shrink-ray** (now with a whole fleet of tasks) 📡🛠️  
-
-### Synopsis
 ```powershell
 <#
 .SYNOPSIS
@@ -54,4 +43,15 @@ The **`reduce-telemetry.ps1`** script now disables a *bounty* of scheduled telem
     forces the “Basic” telemetry level, and wipes out a *barrage* of scheduled
     data-collection tasks. Think of it as a privacy-nuke with a smile. 😎
 #>
+```
+
+### 📦 Quick usage
+
+```powershell
+# Open an elevated PowerShell window
+cd C:\Path\To\ai-silencer
+.\disable-cortana.ps1
+.\disable-copilot.ps1
+.\disable-chat-service.ps1
+.\reduce-telemetry.ps1
 ```
