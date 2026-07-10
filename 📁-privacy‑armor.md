@@ -41,5 +41,6 @@ cd C:\Path\To\privacy-armor
 .\01-Telemetry-Ninja.ps1
 .\02-Services-Shuriken.ps1
 .\03-Firewall-Veil.ps1
+.\04‑Disable‑IPv6.ps1
 ```
 You now have a **privacy‑armor** arsenal that makes Windows whisper instead of shout. Enjoy your ninja‑level Windows privacy!
