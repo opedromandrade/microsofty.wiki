@@ -33,6 +33,14 @@ All three scripts will append their status messages to **`privacy-armor.log`**, 
 #>
 ```
 
+### 4️⃣ 04‑Disable‑IPv6.ps1
+```powershell
+<# SYNOPSIS
+🚫 Turn off IPv6 everywhere – no more “ghost” traffic leaking over the old protocol.
+🧹 Keeps your network footprint tight and your firewall rules simpler.
+#>
+```
+
 ### 📦 Quick usage
 
 ```powershell
@@ -43,4 +51,5 @@ cd C:\Path\To\privacy-armor
 .\03-Firewall-Veil.ps1
 .\04‑Disable‑IPv6.ps1
 ```
-You now have a **privacy‑armor** arsenal that makes Windows whisper instead of shout. Enjoy your ninja‑level Windows privacy!
+
+Your Windows system is now armored with ninja‑level privacy, and you have a full audit trail for future reference. 🎯🦸‍♂️
