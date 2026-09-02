@@ -6,5 +6,7 @@
 | **cleanup‑winget.ps1** | Clear caches & temp files | Deletes `%LOCALAPPDATA%\Packages\Microsoft.DesktopAppInstaller_*\LocalCache` and runs `winget clean` to free space. |
 | **audit‑installed.ps1** | Generate an inventory report | Dumps `winget list --source winget` to `installed‑inventory.csv` with version numbers, useful for compliance or tracking. |
 
+To run each script just type on your terminal ou PowerShell with elevated Admin priveliges `powershell.exe -ExecutionPolicy Bypass -File .\the_file_you_choose.ps1 `
+
 Feel free to cherry‑pick, combine, or expand these ideas to suit your workflow. Happy wing‑winging! 🚀
 
